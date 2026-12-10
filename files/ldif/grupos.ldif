@@ -1,4 +1,4 @@
-dn: cn=webusers,ou=Grupos,dc=tunombre,dc=test
+dn: cn=webusers,ou=Grupos,dc=abraham,dc=test
 objectClass: posixGroup
 cn: webusers
 gidNumber: 2000

@@ -1,6 +1,7 @@
-dn: ou=Usuarios,dc=tunombre,dc=test
+dn: ou=Usuarios,dc=abraham,dc=test
 objectClass: organizationalUnit
 ou: Usuarios
-dn: ou=Grupos,dc=tunombre,dc=test
+
+dn: ou=Grupos,dc=abraham,dc=test
 objectClass: organizationalUnit
 ou: Grupos
